@@ -3,57 +3,70 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Games</title>
-<style>
-  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:#14112b;color:#f3f1ff;line-height:1.6}
-  main{max-width:720px;margin:0 auto;padding:48px 20px}
-  h1{font-size:28px;margin:0 0 8px}
-  p.lead{color:#b9b4d9;margin:0 0 32px}
-  .game{background:#211c45;border-radius:14px;padding:20px 22px;margin:0 0 16px}
-  .game h2{font-size:20px;margin:0 0 6px}
-  .game p{margin:0 0 12px;color:#d6d2f0}
-  a{color:#ffb84d}
-  .links a{margin-right:18px}
-</style>
+<title>Bundit Game</title>
+<meta name="description" content="Small, beautiful mobile games for iPhone and iPad: Reversi Arena, World Warriors, Ember Spire and Noodle Belt.">
+<meta property="og:title" content="Bundit Game"><meta property="og:description" content="Small, beautiful mobile games for iPhone and iPad: Reversi Arena, World Warriors, Ember Spire and Noodle Belt."><meta property="og:image" content="https://kalamell.github.io/games/assets/reversi-arena/hero.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800;900&display=swap">
+<link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
-<main>
-  <h1>Games</h1>
-  <p class="lead">Small, friendly mobile games for iPhone, iPad and Android.</p>
-
-  <section class="game">
-    <h2>Noodle Belt</h2>
-    <p>A cosy colour puzzle: send hungry cats along the noodle shop's conveyor belt to grab the bowls of their colour, and clear every bowl.</p>
-    <p class="links">
-      <a href="noodle-belt/">Privacy policy &amp; support</a>
-    </p>
-  </section>
-
-  <section class="game">
-    <h2>Ember Spire</h2>
-    <p>An idle tower-climbing RPG: fight up a burning spire floor by floor, learn sword, bow and magic skills, and beat each floor's boss.</p>
-    <p class="links">
-      <a href="ember-spire/">Privacy policy &amp; support</a>
-    </p>
-  </section>
-
-  <section class="game">
-    <h2>World Warriors: Idle Legends</h2>
-    <p>An idle RPG: lead a party of warriors from cultures around the world, forge gear and beat each region's boss.</p>
-    <p class="links">
-      <a href="https://apps.apple.com/app/id6844844938">App Store</a>
-      <a href="https://sites.google.com/view/worldwarriorsprivacypolicy">Privacy policy &amp; support</a>
-    </p>
-  </section>
-
-  <section class="game">
-    <h2>Reversi Arena</h2>
-    <p>The classic disc-flipping strategy game, with hints and computer opponents.</p>
-    <p class="links">
-      <a href="https://apps.apple.com/app/id6843409770">App Store</a>
-      <a href="https://sites.google.com/view/reversiarena">Privacy policy &amp; support</a>
-    </p>
-  </section>
+<header class="top"><div class="wrap">
+  <a class="brand" href="./"><span class="dot"></span>Bundit Game</a>
+  <nav><a href="./#games">Games</a><a href="mailto:kalamell84@gmail.com">Contact</a></nav>
+</div></header>
+<section class="home-hero"><div class="wrap">
+  <h1>Small games,<br><em>big fun.</em></h1>
+  <p>Bundit Game makes friendly, good-looking mobile games for iPhone and iPad: quick to pick up, hard to put down.</p>
+  <div class="icons-row"><img src="assets/reversi-arena/icon.webp" alt=""><img src="assets/world-warriors/icon.webp" alt=""><img src="assets/ember-spire/icon.webp" alt=""><img src="assets/noodle-belt/icon.webp" alt=""></div>
+</div></section>
+<main class="wrap" id="games">
+<div class="grid">
+  <a class="card rv" href="reversi-arena/" style="--cardc:#ff4fa3;transition-delay:0ms">
+    <div class="cover"><img src="assets/reversi-arena/hero.webp" alt="Reversi Arena artwork" loading="lazy" style="object-position:center"></div>
+    <div class="body">
+      <img class="icon" src="assets/reversi-arena/icon.webp" alt="Reversi Arena icon">
+      <h2>Reversi Arena</h2>
+      <p class="genre">Anime board battle</p>
+      <p>Anime fighters clash on the Reversi board. Flip, combo and unleash skills.</p>
+      <div class="foot"><span class="badge live">On the App Store</span><span class="more">View game</span></div>
+    </div>
+  </a>
+  <a class="card rv" href="world-warriors/" style="--cardc:#ffbf2e;transition-delay:80ms">
+    <div class="cover"><img src="assets/world-warriors/hero.webp" alt="World Warriors: Idle Legends artwork" loading="lazy" style="object-position:center"></div>
+    <div class="body">
+      <img class="icon" src="assets/world-warriors/icon.webp" alt="World Warriors: Idle Legends icon">
+      <h2>World Warriors</h2>
+      <p class="genre">Idle RPG</p>
+      <p>Lead warriors from around the world, forge legendary gear and beat each region's boss.</p>
+      <div class="foot"><span class="badge live">On the App Store</span><span class="more">View game</span></div>
+    </div>
+  </a>
+  <a class="card rv" href="ember-spire/" style="--cardc:#ff9a3c;transition-delay:160ms">
+    <div class="cover"><img src="assets/ember-spire/poster.webp" alt="Ember Spire artwork" loading="lazy" style="object-position:center 28%"></div>
+    <div class="body">
+      <img class="icon" src="assets/ember-spire/icon.webp" alt="Ember Spire icon">
+      <h2>Ember Spire</h2>
+      <p class="genre">Idle tower RPG</p>
+      <p>Climb a burning tower floor by floor with sword, bow and magic, and beat every boss.</p>
+      <div class="foot"><span class="badge soon">Coming soon</span><span class="more">View game</span></div>
+    </div>
+  </a>
+  <a class="card rv" href="noodle-belt/" style="--cardc:#ff7a59;transition-delay:240ms">
+    <div class="cover"><img src="assets/noodle-belt/hero.webp" alt="Noodle Belt artwork" loading="lazy" style="object-position:center"></div>
+    <div class="body">
+      <img class="icon" src="assets/noodle-belt/icon.webp" alt="Noodle Belt icon">
+      <h2>Noodle Belt</h2>
+      <p class="genre">Cosy colour puzzle</p>
+      <p>Send hungry cats along the conveyor belt to grab the noodle bowls of their colour.</p>
+      <div class="foot"><span class="badge soon">Coming soon</span><span class="more">View game</span></div>
+    </div>
+  </a>
+</div>
 </main>
+<footer><div class="wrap">
+  <span>© 2026 Bundit Game · Small games made with care</span>
+  <span><a href="./">All games</a> · <a href="mailto:kalamell84@gmail.com">kalamell84@gmail.com</a></span>
+</div></footer>
+<script src="./assets/site.js"></script>
 </body>
 </html>
